@@ -1,6 +1,6 @@
 # Voxel Icon
 
-`voxel-icon` is a self-contained Codex Skill for generating clean, playful, low-density isometric voxel icons and explicitly requested four-frame articulated loops.
+`voxel-icon` is a self-contained Codex Skill for generating clean, playful, low-density isometric voxel icons and explicitly requested four-frame physically credible loops.
 
 ![Voxel Icon generation process](docs/voxel-icon-process.gif)
 
@@ -11,7 +11,7 @@
 - Opaque polished face-lit acrylic with broad whole-face highlights, not edge shine.
 - A suspended composition with weak or absent external shadow.
 - An opaque RGB output with exact `#F4F4F4` background.
-- Optional four-frame `rest → forward → rest → back` articulated loops.
+- Optional four-frame `rest → forward → rest → back` physical-motion loops with fixed connections and real 3D pose changes.
 
 ## Palette modes
 
@@ -88,4 +88,3 @@ python3 skill/voxel-icon/scripts/build-generated-loop.py \
 ```
 
 The assembler copies complete frames without masks, inpainting, local compositing, recoloring, or geometry repair.
-

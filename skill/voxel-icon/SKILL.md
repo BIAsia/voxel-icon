@@ -1,6 +1,6 @@
 ---
 name: voxel-icon
-description: Generate clean, playful low-density isometric voxel icon illustrations and explicitly requested four-frame articulated loops built from large opaque face-lit acrylic blocks on an exact #F4F4F4 background. Preserve the subject's native palette by default, with optional explicitly selected Oreo preset-directed modes. Use for voxel art, macro-voxel 3D icons, isometric block-built objects, animated voxel icon loops or GIFs, blocky editorial symbols, emoji-to-voxel objects, or a visually consistent series. Prefer this skill for isolated objects rather than dense cube grids, Minecraft scenes, smooth low-poly renders, glossy edge-lit toys, transparent glass objects, or 2D pixel art.
+description: Generate clean, playful low-density isometric voxel icon illustrations and explicitly requested four-frame physically credible loops built from large opaque face-lit acrylic blocks on an exact #F4F4F4 background. Preserve the subject's native palette by default, with optional explicitly selected Oreo preset-directed modes. Use for voxel art, macro-voxel 3D icons, isometric block-built objects, animated voxel icon loops or GIFs, blocky editorial symbols, emoji-to-voxel objects, or a visually consistent series. Prefer this skill for isolated objects rather than dense cube grids, Minecraft scenes, smooth low-poly renders, glossy edge-lit toys, transparent glass objects, or 2D pixel art.
 ---
 
 # Voxel Icon
@@ -41,7 +41,7 @@ output_mode: still
 9. Iterate with one targeted correction. Keep the approved object unchanged while correcting color, shadow, material, or background.
 10. Run `scripts/normalize-gray-background.py INPUT.png OUTPUT.png` on the accepted render. This replaces near-gray model drift with the exact `#F4F4F4` final field without rerendering the subject.
 11. Verify that the final is an opaque RGB PNG, every clean background region measures `#F4F4F4`, and subject geometry, pixels, scale, framing, and edge quality remain unchanged.
-12. For `output_mode: loop`, generate two complete pose images from the accepted still and follow `references/loop-animation.md`. Animate at least two independently named semantic parts, then assemble the complete generated frames directly. Do not use masks, local compositing, inpainting, background normalization, color matching, or rigid post-transforms to construct loop frames.
+12. For `output_mode: loop`, first identify the real object and write its physical motion model, rigid groups, articulated parts, fixed connections, and forward/back states as required by `references/loop-animation.md`. Generate two complete pose images from the accepted still. Name at least two visibly changing semantic regions; they may move independently or change together as consequences of one credible rigid or articulated motion. Never invent a joint, detach a fixed component, or substitute a 2D whole-frame transform for a newly generated 3D pose. Assemble the complete generated frames directly without masks, local compositing, inpainting, background normalization, color matching, or rigid post-transforms.
 
 For `directed-aggressive`, preserve every structural invariant and use `references/palette-standard-aggressive.md`. Never enable it implicitly.
 

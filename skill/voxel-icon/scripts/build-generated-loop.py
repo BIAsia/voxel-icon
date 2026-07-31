@@ -28,7 +28,10 @@ def parse_args() -> argparse.Namespace:
         "--moving-part",
         action="append",
         required=True,
-        help="Independently animated semantic part; pass at least twice.",
+        help=(
+            "Visible semantic region affected by the physical motion; pass at "
+            "least twice. Regions may move independently or as a coupled rigid group."
+        ),
     )
     parser.add_argument("--duration-ms", type=int, default=300)
     return parser.parse_args()
