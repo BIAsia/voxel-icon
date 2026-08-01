@@ -1,4 +1,0 @@
-interface:
-  display_name: "Build Bitmap Emoji Font"
-  short_description: "Normalize images into crisp bitmap emoji fonts"
-  default_prompt: "Use $build-bitmap-emoji-font to normalize these icon images and build a validated bitmap color font."

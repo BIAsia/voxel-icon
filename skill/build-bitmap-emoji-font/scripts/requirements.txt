@@ -1,2 +1,0 @@
-nanoemoji==0.15.9
-numpy==2.0.2

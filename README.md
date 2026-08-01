@@ -1,6 +1,6 @@
 # Voxel Icon
 
-The free tier of [voxel-obj](https://voxel-obj.vercel.app): two self-contained Codex Skills for generating clean, playful, low-density isometric voxel icons, plus 30 free icons from the pool.
+The free tier of [voxel-obj](https://voxel-obj.vercel.app): a self-contained Codex Skill for generating clean, playful, low-density isometric voxel icons, plus 30 free icons from the pool.
 
 ![Voxel Icon generation process](docs/voxel-icon-process.gif)
 
@@ -9,7 +9,6 @@ The free tier of [voxel-obj](https://voxel-obj.vercel.app): two self-contained C
 | Part | Contents |
 | --- | --- |
 | [`skill/voxel-icon`](skill/voxel-icon/) | The production art Skill: still voxel icons and explicitly requested four-frame physically credible loops. Native object colors by default; directed Oreo-derived palettes optional. |
-| [`skill/build-bitmap-emoji-font`](skill/build-bitmap-emoji-font/) | Normalizes generated icons into transparent glyph masters and builds validated CBDT/CBLC and sbix bitmap color fonts. |
 | [`icons/`](icons/) | 30 free static icons — 15 subjects × 2 palettes (native + directed), 1254 px PNG on the standard `#F4F4F4` background. See [MANIFEST.md](MANIFEST.md). |
 
 The rest of the pool — every icon, the transparent versions, the animated loops, and the Three.js source — ships as one-time paid packs: **https://voxel-obj.vercel.app/price.html**
@@ -39,7 +38,7 @@ Native mode has no fixed hue whitelist and does not collapse unrelated subjects 
 npx skills add BIAsia/voxel-icon
 ```
 
-Or manually, per Skill:
+Or manually:
 
 ```bash
 git clone https://github.com/BIAsia/voxel-icon.git
@@ -48,7 +47,7 @@ rsync -a voxel-icon/skill/voxel-icon/ ~/.codex/skills/voxel-icon/
 python3 -m pip install -r ~/.codex/skills/voxel-icon/scripts/requirements.txt
 ```
 
-Restart or reload Codex after installation so the Skills can be discovered.
+Restart or reload Codex after installation so the Skill can be discovered.
 
 ## Use
 
