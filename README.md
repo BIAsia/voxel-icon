@@ -1,10 +1,20 @@
 # Voxel Icon
 
-`voxel-icon` is a self-contained Codex Skill for generating clean, playful, low-density isometric voxel icons and explicitly requested four-frame physically credible loops.
+The free tier of [voxel-obj](https://voxel-obj.vercel.app): two self-contained Codex Skills for generating clean, playful, low-density isometric voxel icons, plus 30 free icons from the pool.
 
 ![Voxel Icon generation process](docs/voxel-icon-process.gif)
 
-## What it produces
+## What's in this repository
+
+| Part | Contents |
+| --- | --- |
+| [`skill/voxel-icon`](skill/voxel-icon/) | The production art Skill: still voxel icons and explicitly requested four-frame physically credible loops. Native object colors by default; directed Oreo-derived palettes optional. |
+| [`skill/build-bitmap-emoji-font`](skill/build-bitmap-emoji-font/) | Normalizes generated icons into transparent glyph masters and builds validated CBDT/CBLC and sbix bitmap color fonts. |
+| [`icons/`](icons/) | 30 free static icons — 15 subjects × 2 palettes (native + directed), 1254 px PNG on the standard `#F4F4F4` background. See [MANIFEST.md](MANIFEST.md). |
+
+The rest of the pool — every icon, the transparent versions, the animated loops, and the Three.js source — ships as one-time paid packs: **https://voxel-obj.vercel.app/price.html**
+
+## What the art Skill produces
 
 - One isolated subject built from a small number of large rectilinear blocks.
 - A fixed orthographic three-quarter camera and shared coarse base-module scale.
@@ -25,7 +35,11 @@ Native mode has no fixed hue whitelist and does not collapse unrelated subjects 
 
 ## Install
 
-Clone the repository and copy the complete Skill folder into your Codex Skills directory:
+```bash
+npx skills add BIAsia/voxel-icon
+```
+
+Or manually, per Skill:
 
 ```bash
 git clone https://github.com/BIAsia/voxel-icon.git
@@ -34,7 +48,7 @@ rsync -a voxel-icon/skill/voxel-icon/ ~/.codex/skills/voxel-icon/
 python3 -m pip install -r ~/.codex/skills/voxel-icon/scripts/requirements.txt
 ```
 
-Restart or reload Codex after installation so the Skill can be discovered.
+Restart or reload Codex after installation so the Skills can be discovered.
 
 ## Use
 
@@ -45,30 +59,6 @@ Use $voxel-icon to turn the approved alarm clock into a four-frame loop.
 ```
 
 If no palette or motion mode is specified, the Skill uses `palette_mode: native` and `output_mode: still`.
-
-## Package contents
-
-```text
-skill/voxel-icon/
-├── SKILL.md
-├── agents/
-│   └── openai.yaml
-├── assets/
-│   ├── reference-sheet.png
-│   └── macro-block-reference.png
-├── references/
-│   ├── style-spec.md
-│   ├── palette-standard.md
-│   ├── oreo-palette-library.md
-│   ├── palette-standard-aggressive.md
-│   └── loop-animation.md
-└── scripts/
-    ├── normalize-gray-background.py
-    ├── build-generated-loop.py
-    └── requirements.txt
-```
-
-The package is closed-loop at runtime. Its calibration images are internally generated, the complete directed palette registry is bundled locally, and no external image, palette repository, or generation-history checkout is required.
 
 ## Deterministic utilities
 
@@ -88,3 +78,13 @@ python3 skill/voxel-icon/scripts/build-generated-loop.py \
 ```
 
 The assembler copies complete frames without masks, inpainting, local compositing, recoloring, or geometry repair.
+
+## License
+
+See [LICENSE.md](LICENSE.md) — skill code is MIT; the free icons are free for personal and commercial use, no redistribution as a pack.
+
+## Links
+
+- Icon wall — https://voxel-obj.vercel.app
+- Packs — https://voxel-obj.vercel.app/price.html
+- X — https://x.com/mona_biasia
