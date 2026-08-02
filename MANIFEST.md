@@ -1,5 +1,5 @@
 # Voxel Obj — Free Pack — contents
-Exported 2026-08-01
+Exported 2026-08-02
 
 30 static icons (native + directed), #F4F4F4 background
 
