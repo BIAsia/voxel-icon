@@ -1,6 +1,6 @@
 # Voxel Icon
 
-The free tier of [voxel-obj](https://voxel-obj.vercel.app): a self-contained Codex Skill for generating clean, playful, low-density isometric voxel icons, plus 30 free icons from the pool.
+The free tier of [voxel-obj](https://voxel-icon.vercel.app): a self-contained Codex Skill for generating clean, playful, low-density isometric voxel icons, plus 30 free icons from the pool.
 
 ![Voxel Icon generation process](docs/voxel-icon-process.gif)
 
@@ -11,7 +11,7 @@ The free tier of [voxel-obj](https://voxel-obj.vercel.app): a self-contained Cod
 | [`skill/voxel-icon`](skill/voxel-icon/) | The production art Skill: still voxel icons and explicitly requested four-frame physically credible loops. Native object colors by default; directed Oreo-derived palettes optional. |
 | [`icons/`](icons/) | 30 free static icons — 15 subjects × 2 palettes (native + directed), 1254 px PNG on the standard `#F4F4F4` background. See [MANIFEST.md](MANIFEST.md). |
 
-The rest of the pool — every icon, the transparent versions, the animated loops, and the Three.js source — ships as one-time paid packs: **https://voxel-obj.vercel.app/price.html**
+The rest of the pool — every icon, the transparent versions, the animated loops, and the Three.js source — ships as one-time paid packs: **https://voxel-icon.vercel.app/price.html**
 
 ## What the art Skill produces
 
@@ -84,6 +84,6 @@ See [LICENSE.md](LICENSE.md) — skill code is MIT; the free icons are free for 
 
 ## Links
 
-- Icon wall — https://voxel-obj.vercel.app
-- Packs — https://voxel-obj.vercel.app/price.html
+- Icon wall — https://voxel-icon.vercel.app
+- Packs — https://voxel-icon.vercel.app/price.html
 - X — https://x.com/mona_biasia
