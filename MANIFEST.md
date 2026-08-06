@@ -1,6 +1,7 @@
 # Voxel Obj — Free Pack — contents
-Exported 2026-08-02
+Exported 2026-08-06
 
+Source pixel-obj commit: a8b073ca97cba1b4796afe3ee1190751ecc84d16
 30 static icons (native + directed), #F4F4F4 background
 
 ## Subjects
