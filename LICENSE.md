@@ -36,4 +36,4 @@ The 30 icons under `icons/` are free for unlimited personal and commercial proje
 
 You may not resell, redistribute, or republish the icon files themselves — original or modified — on their own or as part of another icon pack, asset library, template, or generator.
 
-The full pool, the animated loops, and the Three.js source ship as paid packs: https://voxel-icon.vercel.app/price.html
+The expanded transparent icon pool and, in the Full pack, the Three.js source ship as paid packs: https://voxel-icon.vercel.app/price.html

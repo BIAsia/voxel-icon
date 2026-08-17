@@ -11,7 +11,7 @@ The free tier of [voxel-obj](https://voxel-icon.vercel.app): a self-contained Co
 | [`skill/voxel-icon`](skill/voxel-icon/) | The production art Skill: still voxel icons and explicitly requested four-frame physically credible loops. Native object colors by default; directed Oreo-derived palettes optional. |
 | [`icons/`](icons/) | 30 free static icons — 15 subjects × 2 palettes (native + directed), 1254 px PNG on the standard `#F4F4F4` background. See [MANIFEST.md](MANIFEST.md). |
 
-The rest of the pool — every icon, the transparent versions, the animated loops, and the Three.js source — ships as one-time paid packs: **https://voxel-icon.vercel.app/price.html**
+The expanded pool and transparent icon versions ship as one-time paid packs; the Full pack also includes the Three.js source: **https://voxel-icon.vercel.app/price.html**
 
 ## What the art Skill produces
 
