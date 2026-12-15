@@ -1,5 +1,8 @@
 # Voxel Icon
 
+[![skills.sh](https://www.skills.sh/b/BIAsia/voxel-icon)](https://skills.sh/BIAsia/voxel-icon)
+[![license](https://img.shields.io/badge/license-MIT%20%2F%20Free%20Icons-blue)](LICENSE.md)
+
 The free tier of [voxel-obj](https://voxel-icon.vercel.app): a self-contained Codex Skill for generating clean, playful, low-density isometric voxel icons, plus 30 free icons from the pool.
 
 ![Voxel Icon generation process](docs/voxel-icon-process.gif)
